@@ -50,7 +50,7 @@
 
 | Platform | Link |
 | :--- | :--- |
-| **LinkedIn** | [Connect with me on LinkedIn](https://www.linkedin.com/in/ayesha-afifa-554b0124b/) |
+| **LinkedIn** | [Connect with me on LinkedIn](https://www.linkedin.com/in/ayesha-afifa-mern/) |
 | **GitHub** | [Follow me on GitHub](https://github.com/ayeshaalifa2025) |
 | **Email** | [Email me directly](mailto:ayeshaafifa2025@gmail.com) |
 
