@@ -54,12 +54,3 @@
 | **GitHub** | [Follow me on GitHub](https://github.com/ayeshaalifa2025) |
 | **Email** | [Email me directly](mailto:ayeshaafifa2025@gmail.com) |
 
-## 📊 GitHub Stats 
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ayeshaalifa2025&show_icons=true&theme=buefy&hide_border=true&count_private=true" alt="Ayesha's GitHub Stats" />
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayeshaalifa2025&layout=compact&theme=buefy&hide_border=true" alt="Top Languages" />
-  
-  <img src="https://github-readme-streak-stats.vercel.app/?user=ayeshaalifa2025&theme=buefy&hide_border=true" alt="GitHub Streak" />
-</div>
